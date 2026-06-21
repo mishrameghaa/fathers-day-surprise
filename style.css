@@ -1,0 +1,221 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #0f172a, #1e293b);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.stars {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.4;
+  background-image:
+    radial-gradient(2px 2px at 20px 30px, white, transparent),
+    radial-gradient(2px 2px at 150px 100px, white, transparent),
+    radial-gradient(1px 1px at 90px 200px, white, transparent);
+  background-size: 250px 250px;
+}
+
+#intro,
+#game,
+#slideshow {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+}
+
+#intro h1 {
+  font-family: 'Caveat', cursive;
+  font-size: 5rem;
+  color: #ffb3c6;
+  animation: glow 2s infinite alternate;
+}
+
+.intro-text {
+  margin: 20px 0 35px;
+  color: #d1d5db;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #ff7aa2;
+  }
+
+  to {
+    text-shadow: 0 0 30px #ffb3c6;
+  }
+}
+
+#startBtn {
+  padding: 15px 35px;
+  border: none;
+  border-radius: 50px;
+  background: #ff7aa2;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#startBtn:hover {
+  transform: scale(1.05);
+}
+
+#game h2 {
+  color: #ffb3c6;
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.gift-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.gift {
+  font-size: 5rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.gift:hover {
+  transform: scale(1.15) rotate(10deg);
+}
+
+.memory-card {
+  width: 90%;
+  max-width: 380px;
+  margin: 40px auto 0;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  padding: 20px;
+  border-radius: 25px;
+  animation: fadeIn 0.8s ease;
+}
+
+.memory-card img {
+  width: 100%;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+
+.memory-card h3 {
+  color: #ffb3c6;
+  margin-bottom: 10px;
+  font-family: 'Caveat', cursive;
+  font-size: 2rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#slideshow {
+  align-items: center;
+}
+
+#slideImage {
+  width: 320px;
+  max-width: 85%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, .5);
+}
+
+#caption {
+  margin-top: 20px;
+  color: #ffd6e0;
+  font-size: 2rem;
+  font-family: 'Caveat', cursive;
+}
+
+#gallery {
+  columns: 3;
+  column-gap: 25px;
+  padding: 60px 20px;
+}
+
+.card {
+  break-inside: avoid;
+  background: white;
+  color: #333;
+  margin-bottom: 25px;
+  padding: 12px 12px 25px;
+  border-radius: 12px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, .3);
+}
+
+.rotate-left {
+  transform: rotate(-3deg);
+}
+
+.rotate-right {
+  transform: rotate(3deg);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.card p {
+  margin-top: 15px;
+  font-family: 'Caveat', cursive;
+  font-size: 1.5rem;
+}
+
+#letter {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, .1);
+  border-radius: 25px;
+}
+
+#letter h2,
+#letter h3 {
+  color: #ffb3c6;
+  font-family: 'Caveat', cursive;
+}
+
+#letter p {
+  margin-top: 20px;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  #gallery {
+    columns: 1;
+  }
+
+  #intro h1 {
+    font-size: 3.5rem;
+  }
+
+  .gift {
+    font-size: 4rem;
+  }
+}

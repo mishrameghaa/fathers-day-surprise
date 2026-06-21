@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Father's Day Papa ❤️</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="stars"></div>
+
+  <audio id="music" loop>
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+
+  <section id="intro">
+    <h1>Happy Father's Day Papa ❤️</h1>
+
+    <p class="intro-text">
+      Ek chhoti si journey hamari sabse pyari yaadon ki ✨
+    </p>
+
+    <button id="startBtn">Start Journey 🎁</button>
+  </section>
+
+  <section id="game" class="hidden">
+
+    <h2>🎁 Unlock Our Memories 🎁</h2>
+
+    <p>Har gift box me ek khaas yaad chhupi hai ❤️</p>
+
+    <div class="gift-container">
+      <div class="gift" onclick="unlockMemory(0)">🎁</div>
+      <div class="gift" onclick="unlockMemory(1)">🎁</div>
+      <div class="gift" onclick="unlockMemory(2)">🎁</div>
+    </div>
+
+    <div id="memoryCard" class="memory-card hidden">
+      <img id="memoryImage" src="" alt="">
+      <h3 id="memoryTitle"></h3>
+      <p id="memoryText"></p>
+    </div>
+
+  </section>
+
+  <section id="slideshow" class="hidden">
+    <img id="slideImage" src="" alt="">
+    <p id="caption"></p>
+  </section>
+
+  <section id="gallery" class="hidden">
+
+    <div class="card rotate-left">
+      <img src="images/photo1.jpeg" alt="">
+      <p>My First Birthday 🎂</p>
+    </div>
+
+    <div class="card rotate-right">
+      <img src="images/photo2.jpeg" alt="">
+      <p>Khatu Shyam Ji Memories 👧</p>
+    </div>
+
+    <div class="card rotate-left">
+      <img src="images/photo3.jpeg" alt="">
+      <p>Birthday Memories 🎂</p>
+    </div>
+
+    <div class="card rotate-right">
+      <img src="images/photo4.jpeg" alt="">
+      <p>Selfie Moments ❤️</p>
+    </div>
+
+    <div class="card rotate-left">
+      <img src="images/photo5.jpeg" alt="">
+      <p>Special Memories ✨</p>
+    </div>
+
+    <div class="card rotate-right">
+      <img src="images/photo6.jpeg" alt="">
+      <p>Diwali Memories 📸</p>
+    </div>
+
+    <div class="card rotate-left">
+      <img src="images/photo7.jpeg" alt="">
+      <p>Papa Day Moments 💕</p>
+    </div>
+
+  </section>
+
+  <section id="letter" class="hidden">
+
+    <h2>Dear Papa 💌</h2>
+
+    <p>
+      Aap meri Life ka sabse Best part ho papa you are allways my hero , meri sabse badi taqat ho aur meri har muskurahat ki wajah ho.
+
+      Bachpan se lekar aaj tak aapne hamesha mera saath diya hai. 
+
+      Apne hmesh aapni chize sacrifies krke hmare liye sab kiya m bhot lucky hu ki aap mere papa ho .
+
+      I feel Proud ki m aapki beti hu 
+
+      Phle sab chize milna bhot aasan lgta tha ki papa sab diladenge pr papa dilate kese the kitna struggle krte the vo aaja pta lga jab khud ki baari aayi.
+
+      ab har chiz soch samjh k leni or krni padti h.
+
+      Thankyou so much papa hmesha hmare liye itna sab kiya aapne. 
+
+      H.mesha aapne hmari sari wish puri ki apni wish ko sacrifies krke
+
+      Main bahut lucky hoon ki aap mere Papa ho.
+      <br><br>
+      Thank you for everything. ❤️
+      <br><br>
+      I love you forever.
+    </p>
+
+    <h3>– Your Loving Daughter, Megha 💖</h3>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
